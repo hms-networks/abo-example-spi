@@ -14,9 +14,9 @@ the SPI master.
 ```
 
 The HMS driver is included unchanged as a Git submodule in
-`lib/abo-driver-spi/`. HMS's port header (`port/port.h`) is copied unchanged
-from the driver's `examples/ports/`. `--dump` reads the received and sent frames from the
-handle's public `wireRx` and `wireTx` fields. The port (`Port_Open`, `Port_Close` and the two callbacks
+`lib/abo-driver-spi/`. The port header `port/port.h` declares `Port_Open` and
+`Port_Close`. `--dump` reads the received and sent frames with the driver's
+`ABO_SPI_WireToHost` and `ABO_SPI_WireFromHost`. The port (`Port_Open`, `Port_Close` and the two callbacks
 `Transfer` and `NowUs`) is implemented in `port/port_mcp2210.c`.
 
 This README has two parts:

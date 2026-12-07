@@ -29,7 +29,7 @@ extern "C" {
  *
  * Call it before `ABO_SPI_Init`, and pass the same port to it.
  *
- * @param port Zeroed and filled with `transfer`, `nowUs` and `ctx`.
+ * @param port Zeroed and filled with `transfer`, `nowUs` and `context`.
  * @return false when the hardware behind it could not be opened. The reason is
  *         printed by the port, which is the only place that knows what it was.
  */

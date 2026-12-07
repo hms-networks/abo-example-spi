@@ -77,7 +77,7 @@ target_include_directories(abo_spi PUBLIC "${ONE_DRIVER_DIR}/inc" "${ONE_CONFIG_
 target_compile_options(abo_spi PRIVATE ${ONE_WARNINGS})
 
 # ------------------------------------------------------------------------------
-# The MCP2210 port, in place of HMS's examples/ports/template.c. hidapi is
+# The MCP2210 port. hidapi is
 # linked by the program, not here.
 # ------------------------------------------------------------------------------
 

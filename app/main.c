@@ -1,13 +1,13 @@
 /*******************************************************************************
 ** Anybus ONE Fast SPI over an MCP2210 - console application for a PC.
 **
-** The main loop of HMS's examples/io_channels.c, plus what a PC bring-up wants:
+** A main loop with data sets, plus what a PC bring-up wants:
 ** command-line selection of the MCP2210, a once-a-second status line with the
 ** driver's nine counters and the USB transfer times, and a clean Ctrl+C exit.
 **
-** UseTheFrame() uses the names of the configuration in config/, exactly
-** like HMS's example. When you drop in your own abo_spi_config.h from
-** Anybus Studio, change the names in UseTheFrame() and FillBeforeFirstCycle().
+** UseTheFrame() uses the names of the configuration in config/. When you drop
+** in your own abo_spi_config.h from Anybus Studio, change the names in
+** UseTheFrame() and FillBeforeFirstCycle().
 *******************************************************************************/
 
 #include <signal.h>
@@ -154,9 +154,9 @@ static void PrintStatus(double seconds, bool dump)
 
    if (dump)
    {
-      /* The raw wire frames of the last transfer, MISO and MOSI, accepted or not; the driver has no accessor for them. */
-      PrintHex("to-host", oneLink.wireRx, ABO_SPI_FRAME_LENGTH);
-      PrintHex("from-host", oneLink.wireTx, ABO_SPI_FRAME_LENGTH);
+      /* The raw wire frames of the last transfer, MISO and MOSI, accepted or not. */
+      PrintHex("to-host", ABO_SPI_WireToHost(&oneLink), ABO_SPI_FRAME_LENGTH);
+      PrintHex("from-host", ABO_SPI_WireFromHost(&oneLink), ABO_SPI_FRAME_LENGTH);
    }
 
    fflush(stdout);

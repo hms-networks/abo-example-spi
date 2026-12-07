@@ -1,7 +1,6 @@
 /*******************************************************************************
 ** Anybus ONE Fast SPI - porting layer for a PC with a Microchip MCP2210
-** USB-to-SPI bridge. Implements examples/ports/port.h,
-** in place of HMS's empty examples/ports/template.c.
+** USB-to-SPI bridge. Implements port.h.
 **
 ** The two callbacks the driver needs:
 **   Transfer - one MCP2210 SPI transaction of exactly `length` bytes: chip
@@ -209,9 +208,9 @@ static bool OpenDevice(void)
 ** Exchange exactly length bytes, full duplex, under one chip-select assertion.
 **------------------------------------------------------------------------------
 */
-static int32_t Transfer(void* ctx, const uint8_t* tx, uint8_t* rx, uint16_t length, uint32_t timeoutUs)
+static int32_t Transfer(void* context, const uint8_t* tx, uint8_t* rx, uint16_t length, uint32_t timeoutUs)
 {
-   PortState_t* state = (PortState_t*)ctx;
+   PortState_t* state = (PortState_t*)context;
    uint32_t timeoutMs = (timeoutUs + 999u) / 1000u;
    uint64_t started;
    uint32_t elapsed;
@@ -281,9 +280,9 @@ static int32_t Transfer(void* ctx, const uint8_t* tx, uint8_t* rx, uint16_t leng
 ** A free-running microsecond counter. Wraps at 32 bits, which the driver expects.
 **------------------------------------------------------------------------------
 */
-static uint32_t NowUs(void* ctx)
+static uint32_t NowUs(void* context)
 {
-   (void)ctx;
+   (void)context;
 
    return (uint32_t)PcClock_NowUs();
 }
@@ -356,7 +355,7 @@ bool Port_Open(ABO_SPI_Port_t* port)
 
    port->transfer = Transfer;
    port->nowUs = NowUs;
-   port->ctx = &portState;
+   port->context = &portState;
 
    return true;
 }

@@ -1,7 +1,7 @@
 /*******************************************************************************
 ** Anybus ONE Fast SPI - MCP2210 porting layer: the PC-side extras.
 **
-** port.h (HMS's examples/ports/port.h, unchanged) declares Port_Open() and
+** port.h declares Port_Open() and
 ** Port_Close(). This header adds what a PC host wants on top: choosing which
 ** MCP2210 / chip-select pin / bit rate to use, and timing statistics.
 **
