@@ -31,7 +31,6 @@ static uint16_t exampleControlWord;
 
 static bool exampleSetpointIsLive;
 static bool wasOnline;
-static uint16_t loopbackCounter;
 
 static volatile sig_atomic_t stopRequested;
 
