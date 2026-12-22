@@ -1,6 +1,6 @@
-# Anybus ONE Fast SPI on a PC, through an MCP2210
+# Anybus ONE SPI on a PC, through an MCP2210
 
-This project runs the HMS **Anybus ONE Fast SPI host driver** in a console
+This project runs the HMS **Anybus ONE SPI host driver** in a console
 application on a Windows PC. A Microchip **MCP2210** USB-to-SPI bridge acts as
 the SPI master.
 

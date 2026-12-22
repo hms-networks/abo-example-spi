@@ -1,5 +1,5 @@
 /*******************************************************************************
-** PC clock helpers for the Anybus ONE Fast SPI / MCP2210 port.
+** PC clock helpers for the Anybus ONE SPI / MCP2210 port.
 **
 ** A monotonic microsecond clock and a sleep, for Windows and POSIX hosts.
 *******************************************************************************/

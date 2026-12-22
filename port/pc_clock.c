@@ -1,5 +1,5 @@
 /*******************************************************************************
-** PC clock helpers for the Anybus ONE Fast SPI / MCP2210 port.
+** PC clock helpers for the Anybus ONE SPI / MCP2210 port.
 *******************************************************************************/
 
 /* Before any system header: clock_gettime and nanosleep under -std=c99. */
