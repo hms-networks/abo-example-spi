@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.21) # CMakePresets.json version 3
 
 project(one_spi_mcp2210
         VERSION 0.1.0
-        DESCRIPTION "Anybus ONE Fast SPI host driver on a PC through a Microchip MCP2210"
+        DESCRIPTION "Anybus ONE SPI host driver on a PC through a Microchip MCP2210"
         LANGUAGES C)
 
 # C99 is set per target below (the driver's requirement), not globally:

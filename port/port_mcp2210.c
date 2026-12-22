@@ -1,5 +1,5 @@
 /*******************************************************************************
-** Anybus ONE Fast SPI - porting layer for a PC with a Microchip MCP2210
+** Anybus ONE SPI - porting layer for a PC with a Microchip MCP2210
 ** USB-to-SPI bridge. Implements port.h.
 **
 ** The two callbacks the driver needs:

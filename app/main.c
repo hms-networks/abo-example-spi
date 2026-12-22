@@ -1,5 +1,5 @@
 /*******************************************************************************
-** Anybus ONE Fast SPI over an MCP2210 - console application for a PC.
+** Anybus ONE SPI over an MCP2210 - console application for a PC.
 **
 ** A main loop with data sets, plus what a PC bring-up wants:
 ** command-line selection of the MCP2210, a once-a-second status line with the
@@ -238,7 +238,7 @@ int main(int argc, char** argv)
       }
    }
 
-   printf("Anybus ONE Fast SPI driver %s over MCP2210\n", ABO_SPI_DRIVER_VERSION);
+   printf("Anybus ONE SPI driver %s over MCP2210\n", ABO_SPI_DRIVER_VERSION);
 #if defined(ABO_SPI_CONFIG_NAME) && defined(ABO_SPI_CONFIG_HASH)
    /* Not every generated header carries the name and hash. */
    printf("Configuration \"%s\" (%s), ", ABO_SPI_CONFIG_NAME, ABO_SPI_CONFIG_HASH);
